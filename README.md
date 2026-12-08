@@ -1,6 +1,6 @@
 # HydroCorridor
 
-**[Explore the live demonstration](https://dipayansardar73-decode.github.io/HydroCorridor/)** · [Example calculation report](https://dipayansardar73-decode.github.io/HydroCorridor/reports/example-calculation-report.html) · [Verification report](docs/VERIFICATION.md)
+**[Explore the live demonstration](https://dipayansardar73-decode.github.io/HydroCorridor/)** · [Public study report](https://dipayansardar73-decode.github.io/HydroCorridor/reports/public-study-report.html) · [Verification report](docs/VERIFICATION.md)
 
 **GIS-based highway drainage, hydrological analysis and hydraulic screening toolkit for civil infrastructure.**
 
@@ -78,7 +78,9 @@ Calculations use SI units and $g=9.81\ \mathrm{m/s^2}$. The same golden fixtures
 
 ### Rainfall–runoff
 
-$$Q=0.278\,C\,i\,A$$
+$$
+Q=0.278\,C\,i\,A
+$$
 
 | Variable | Definition | Unit |
 |---|---|---|
@@ -91,13 +93,17 @@ The rounded conversion factor **0.278** is deliberately retained to match the su
 
 For areas with multiple explicitly assigned runoff coefficients:
 
-$$C_w=\frac{\sum_j C_j A_j}{\sum_j A_j}$$
+$$
+C_w=\frac{\sum_j C_j A_j}{\sum_j A_j}
+$$
 
 Land-cover class alone does not determine $C_j$. Coefficients require evidence or a stated scenario assumption. Incomplete land-cover coverage blocks application of the weighted coefficient.
 
 Historical accumulated rainfall is converted to intensity by:
 
-$$i=\frac{P\,s\,60}{\Delta t}$$
+$$
+i=\frac{P\,s\,60}{\Delta t}
+$$
 
 Here $P$ is the supplied accumulated value, $s$ its declared scale factor, and $\Delta t$ the interval in minutes; the scaled accumulation must be in millimetres. Product metadata must be checked. Design IDF import requires a source, return period, duration and supplied time of concentration, with duration equal to that time of concentration. User-provided approval claims are not independently certified.
 
@@ -105,15 +111,23 @@ Here $P$ is the supplied accumulated value, $s$ its declared scale factor, and $
 
 For a rectangular section:
 
-$$A_f=by,\qquad P_w=b+2y,\qquad T=b$$
+$$
+A_f=by,\qquad P_w=b+2y,\qquad T=b
+$$
 
 For a symmetric trapezoidal section:
 
-$$A_f=y(b+zy),\qquad P_w=b+2y\sqrt{1+z^2},\qquad T=b+2zy$$
+$$
+A_f=y(b+zy),\qquad P_w=b+2y\sqrt{1+z^2},\qquad T=b+2zy
+$$
 
-$$R=\frac{A_f}{P_w},\qquad Q_{ref}=\frac{1}{n}A_f R^{2/3}\sqrt{S_f}$$
+$$
+R=\frac{A_f}{P_w},\qquad Q_{ref}=\frac{1}{n}A_f R^{2/3}\sqrt{S_f}
+$$
 
-$$V=\frac{Q_{ref}}{A_f},\qquad Fr=\frac{V}{\sqrt{gA_f/T}}$$
+$$
+V=\frac{Q_{ref}}{A_f},\qquad Fr=\frac{V}{\sqrt{gA_f/T}}
+$$
 
 | Variable | Definition | Unit |
 |---|---|---|
@@ -128,15 +142,21 @@ $$V=\frac{Q_{ref}}{A_f},\qquad Fr=\frac{V}{\sqrt{gA_f/T}}$$
 
 Normal depth is found by bracketed bisection within the specified allowable model depth. Demand outside that range is explicitly flagged. Zero demand is handled separately. Rectangular critical depth is:
 
-$$y_c=\left(\frac{Q^2}{g b^2}\right)^{1/3}$$
+$$
+y_c=\left(\frac{Q^2}{g b^2}\right)^{1/3}
+$$
 
 The demand/reference ratio is **not a safety factor**. A value below one does not establish adequacy, and a value above one does not predict failure. Width obstruction is an idealised effective-geometry sensitivity scenario with area/perimeter recomputed, not a validated debris-blockage model.
 
 ### Noncohesive sediment scenarios
 
-$$\tau=\rho_w g R S_f$$
+$$
+\tau=\rho_w g R S_f
+$$
 
-$$\theta=\frac{\tau}{(\rho_s-\rho_w)g d_{50}},\qquad \tau_c=\theta_c(\rho_s-\rho_w)g d_{50}$$
+$$
+\theta=\frac{\tau}{(\rho_s-\rho_w)g d_{50}},\qquad \tau_c=\theta_c(\rho_s-\rho_w)g d_{50}
+$$
 
 | Variable | Definition | Unit |
 |---|---|---|
@@ -300,7 +320,7 @@ The following are proposed work, not released capabilities:
 
 ## Author and licence
 
-**Dipayan Sardar**  
+**Dipayan Sardar**
 Department of Civil Engineering, Jadavpur University, India
 
 Original code is released under the [MIT License](LICENSE). Third-party packages, public datasets and supplied materials retain their own licences and attribution requirements. Development used AI-assisted coding; engineering interpretation and field validation remain separate responsibilities.

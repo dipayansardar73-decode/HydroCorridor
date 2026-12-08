@@ -1,0 +1,660 @@
+{
+  "report_id": "HC-c81620858aa9-1796751939151",
+  "created_at": "2026-12-08T17:45:39.151Z",
+  "validation_release": "HC-1.0.0",
+  "project": "Badami public road study — OSM / Copernicus",
+  "case_id": "c81620858aa9",
+  "gis_run_id": "HCW-d1ebdc97",
+  "stationing": "Computed distance along supplied route from 0+000; not official chainage",
+  "crs": "EPSG:32643",
+  "inventory": [],
+  "rainfall_records": [],
+  "vertical_datum": "Copernicus EGM2008 orthometric; not surveyed invert elevations",
+  "data_class": "public",
+  "rainfall_source": "Assumed scenario intensity; no approved IDF or return period",
+  "sources": [
+    {
+      "id": "copernicus-glo30",
+      "data_class": "public",
+      "uri": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N15_00_E075_00_DEM/Copernicus_DSM_COG_10_N15_00_E075_00_DEM.tif",
+      "license": "Copernicus DEM free licence; produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "version": "2021 public release; asset index modification 2022-05-09",
+      "acquired_at": "2026-12-08T15:46:19.108475+00:00",
+      "sha256": "48442da918569fc1f1ff77361dcfb7347121574c77c7a489b486e513498ce992",
+      "vertical_datum": "EGM2008 orthometric heights (product documentation)",
+      "units": "m",
+      "original_crs": "EPSG:4326",
+      "original_resolution": [
+        0.0002777777777777778,
+        0.0002777777777777778
+      ],
+      "native_bounds": [
+        74.99986111111112,
+        15.000138888888888,
+        75.99986111111112,
+        16.000138888888888
+      ],
+      "attribution": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+      "crop_bounds_wgs84": [
+        75.65,
+        15.89,
+        75.71,
+        15.95
+      ],
+      "native_resolution_unit": "degrees"
+    },
+    {
+      "id": "osm-road",
+      "data_class": "public",
+      "uri": "https://www.openstreetmap.org/way/1276231305",
+      "acquisition_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=75.670,15.910,75.690,15.930",
+      "license": "© OpenStreetMap contributors, ODbL 1.0",
+      "acquired_at": "2026-12-08T15:46:19.108475+00:00",
+      "sha256": "aedc11c338a8fcc7d5b16a870d8efadd44faa50580ba2e1d6a41395edd54b04b",
+      "crs": "EPSG:4326",
+      "limitations": "OSM geometry, no official project or as-built stationing",
+      "tags": {
+        "highway": "primary",
+        "name": "Ramadurga Road",
+        "name:kn": "ರಾಮದುರ್ಗ ರಸ್ತೆ",
+        "ref": "SH14"
+      }
+    },
+    {
+      "id": "worldcover2021",
+      "data_class": "public",
+      "uri": "https://esa-worldcover.s3.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N15E075_Map.tif",
+      "license": "CC BY 4.0 — © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+      "version": "2021 v200",
+      "acquired_at": "2026-12-08T15:46:19.108475+00:00",
+      "sha256": "a900a413c9df5314c021e5c3c83f5d3c6c1422507ad0e8ab4c70b13080ec3c2e",
+      "original_crs": "EPSG:4326",
+      "original_resolution": [
+        0.00008333333333333333,
+        0.00008333333333333333
+      ],
+      "native_bounds": [
+        75,
+        15,
+        78,
+        18
+      ],
+      "crop_bounds_wgs84": [
+        75.65,
+        15.89,
+        75.71,
+        15.95
+      ],
+      "native_resolution_unit": "degrees"
+    }
+  ],
+  "limitations": "Preliminary screening only. Requires full hydraulic assessment. Steady uniform free-surface reference does not establish culvert capacity, headwater, overtopping, safety or design compliance. Unknown invert, crest, inlet losses, tailwater and datum require field survey. Rainfall/C inputs are assumptions unless evidenced. Nested basins must not be summed.",
+  "gis_processing_log": [
+    "Valid cells: 47397/47730; cell area 900 m²",
+    "Original elevation retained; priority-flood spill filling, flats route to earlier flood parent",
+    "Changed cells: 3743; maximum correction 3.3999 m; uncertain corrections require review",
+    "D8 distance-corrected downhill; inclusive accumulation; acyclic topological traversal passed",
+    "Terminal accumulated cells 47397 = valid cell count",
+    "Stream threshold 18000 m²; exact segment/route intersections; dedup within 63.64 m",
+    "Nearest stream-cell outlets; original/snap coordinates retained; no hypothetical culvert burning",
+    "Catchment areas count actual metric cells; boundary and NoData tests applied; overlapping basins flagged",
+    "No independent GRASS cross-validation performed; inspect before engineering use",
+    "NASA IMERG Final rainfall not acquired: authenticated NASA/PPS access not configured. Rainfall remains an explicit assumed scenario; CSV import supports scaled accumulation/rate.",
+    "Public input authenticity and metric area/topology checks passed; watershed has NOT been independently validated in GRASS or field surveyed.",
+    "Browser worker: threshold 18000 m²; 3 recomputed crossings; inclusive upstream cell tracing; original routing grid unchanged"
+  ],
+  "gis_candidates": [
+    {
+      "id": "C-032478",
+      "station_m": 365.53988745972185,
+      "original_xy": [
+        569941.5149462979,
+        1759015.9971718786
+      ],
+      "outlet_xy": [
+        569953.1528946394,
+        1759004.359223537
+      ],
+      "outlet_cell": 32478,
+      "snap_distance_m": 16.458544382901543,
+      "snap_source": "nearest threshold stream cell",
+      "source_ids": [
+        "X-32262"
+      ],
+      "area_km2": 0.0792,
+      "flags": [
+        "incomplete_upstream_boundary",
+        "landcover_partial_coverage"
+      ],
+      "nested_with": [],
+      "landcover": [
+        {
+          "code": 10,
+          "label": "Tree cover",
+          "area_km2": 0.0054,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 0,
+          "label": "Unavailable",
+          "area_km2": 0.0063,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 40,
+          "label": "Cropland",
+          "area_km2": 0.0549,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 20,
+          "label": "Shrubland",
+          "area_km2": 0.009,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 50,
+          "label": "Built-up",
+          "area_km2": 0.0009,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 30,
+          "label": "Grassland",
+          "area_km2": 0.0009,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 60,
+          "label": "Bare / sparse",
+          "area_km2": 0.0018,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        }
+      ],
+      "elevation_min_m": 566.5885039553783,
+      "elevation_max_m": 571.4752420600444,
+      "slope_mean_deg": 1.0017079377837672,
+      "flow_path_m": 579.4112549695428
+    },
+    {
+      "id": "C-029935",
+      "station_m": 1545.7684513876857,
+      "original_xy": [
+        571069.6615155432,
+        1759357.850602633
+      ],
+      "outlet_xy": [
+        571063.1528946394,
+        1759364.359223537
+      ],
+      "outlet_cell": 29935,
+      "snap_distance_m": 9.204579954537529,
+      "snap_source": "nearest threshold stream cell",
+      "source_ids": [
+        "X-29935"
+      ],
+      "area_km2": 0.0387,
+      "flags": [],
+      "nested_with": [],
+      "landcover": [
+        {
+          "code": 40,
+          "label": "Cropland",
+          "area_km2": 0.0279,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 20,
+          "label": "Shrubland",
+          "area_km2": 0.0072,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 50,
+          "label": "Built-up",
+          "area_km2": 0.0027,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 30,
+          "label": "Grassland",
+          "area_km2": 0.0009,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        }
+      ],
+      "elevation_min_m": 556.570182626451,
+      "elevation_max_m": 560.896442990151,
+      "slope_mean_deg": 1.2694690962315738,
+      "flow_path_m": 367.27922061357856
+    },
+    {
+      "id": "C-029084",
+      "station_m": 1846.3122155507544,
+      "original_xy": [
+        571347.6230267835,
+        1759469.889091393
+      ],
+      "outlet_xy": [
+        571333.1528946394,
+        1759484.359223537
+      ],
+      "outlet_cell": 29084,
+      "snap_distance_m": 20.46385712736633,
+      "snap_source": "nearest threshold stream cell",
+      "source_ids": [
+        "X-29084"
+      ],
+      "area_km2": 0.8838,
+      "flags": [
+        "incomplete_upstream_boundary",
+        "landcover_partial_coverage"
+      ],
+      "nested_with": [],
+      "landcover": [
+        {
+          "code": 40,
+          "label": "Cropland",
+          "area_km2": 0.7488,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 10,
+          "label": "Tree cover",
+          "area_km2": 0.0981,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 30,
+          "label": "Grassland",
+          "area_km2": 0.0018,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 20,
+          "label": "Shrubland",
+          "area_km2": 0.0234,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 50,
+          "label": "Built-up",
+          "area_km2": 0.0081,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        },
+        {
+          "code": 0,
+          "label": "Unavailable",
+          "area_km2": 0.0036,
+          "coefficient": null,
+          "coefficient_basis": "user assumption required"
+        }
+      ],
+      "elevation_min_m": 555.4209510514321,
+      "elevation_max_m": 576.3240051382509,
+      "slope_mean_deg": 1.3759801236587028,
+      "flow_path_m": 2483.0865786510126
+    }
+  ],
+  "records": [
+    {
+      "analysis": {
+        "runoff_coefficient": 0.5,
+        "rainfall_intensity_mm_h": 40,
+        "section_type": "rectangular",
+        "width_m": 2,
+        "depth_m": 1,
+        "side_slope_h_v": 0,
+        "manning_n": 0.015,
+        "energy_slope_m_m": 0.005,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "C-032478",
+        "station_m": 365.53988745972185,
+        "catchment_km2": 0.0792,
+        "data_class": "derived"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 0.4403520000000001,
+        "flow_area_m2": 2,
+        "wetted_perimeter_m": 4,
+        "top_width_m": 2,
+        "hydraulic_radius_m": 0.5,
+        "reference_flow_m3_s": 5.939324787602262,
+        "reference_velocity_m_s": 2.969662393801131,
+        "froude_reference": 0.948140233005163,
+        "demand_reference_ratio": 0.07414176118456937,
+        "effective_width_m": 2,
+        "normal_depth_m": 0.16935759465903882,
+        "critical_depth_m": 0.17032967426310786
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    },
+    {
+      "analysis": {
+        "runoff_coefficient": 0.5,
+        "rainfall_intensity_mm_h": 40,
+        "section_type": "rectangular",
+        "width_m": 2,
+        "depth_m": 1,
+        "side_slope_h_v": 0,
+        "manning_n": 0.015,
+        "energy_slope_m_m": 0.005,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "C-029935",
+        "station_m": 1545.7684513876857,
+        "catchment_km2": 0.0387,
+        "data_class": "derived"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 0.215172,
+        "flow_area_m2": 2,
+        "wetted_perimeter_m": 4,
+        "top_width_m": 2,
+        "hydraulic_radius_m": 0.5,
+        "reference_flow_m3_s": 5.939324787602262,
+        "reference_velocity_m_s": 2.969662393801131,
+        "froude_reference": 0.948140233005163,
+        "demand_reference_ratio": 0.036228360578823664,
+        "effective_width_m": 2,
+        "normal_depth_m": 0.10784727294429827,
+        "critical_depth_m": 0.1056689774547656
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    },
+    {
+      "analysis": {
+        "runoff_coefficient": 0.5,
+        "rainfall_intensity_mm_h": 40,
+        "section_type": "rectangular",
+        "width_m": 2,
+        "depth_m": 1,
+        "side_slope_h_v": 0,
+        "manning_n": 0.015,
+        "energy_slope_m_m": 0.005,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "C-029084",
+        "station_m": 1846.3122155507544,
+        "catchment_km2": 0.8838,
+        "data_class": "derived"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 4.913928,
+        "flow_area_m2": 2,
+        "wetted_perimeter_m": 4,
+        "top_width_m": 2,
+        "hydraulic_radius_m": 0.5,
+        "reference_flow_m3_s": 5.939324787602262,
+        "reference_velocity_m_s": 2.969662393801131,
+        "froude_reference": 0.948140233005163,
+        "demand_reference_ratio": 0.8273546532187172,
+        "effective_width_m": 2,
+        "normal_depth_m": 0.8685748001001767,
+        "critical_depth_m": 0.8505689530271516
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    },
+    {
+      "analysis": {
+        "runoff_coefficient": 0.5,
+        "rainfall_intensity_mm_h": 40,
+        "section_type": "rectangular",
+        "width_m": 2,
+        "depth_m": 1,
+        "side_slope_h_v": 0,
+        "manning_n": 0.015,
+        "energy_slope_m_m": 0.005,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "SYN-01",
+        "station_m": 250,
+        "data_class": "synthetic",
+        "catchment_km2": 0.1,
+        "description": "Small catchment scenario"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 0.556,
+        "flow_area_m2": 2,
+        "wetted_perimeter_m": 4,
+        "top_width_m": 2,
+        "hydraulic_radius_m": 0.5,
+        "reference_flow_m3_s": 5.939324787602262,
+        "reference_velocity_m_s": 2.969662393801131,
+        "froude_reference": 0.948140233005163,
+        "demand_reference_ratio": 0.09361333482900172,
+        "effective_width_m": 2,
+        "normal_depth_m": 0.19659356436655823,
+        "critical_depth_m": 0.1989788247813276
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    },
+    {
+      "analysis": {
+        "runoff_coefficient": 0.65,
+        "rainfall_intensity_mm_h": 80,
+        "section_type": "rectangular",
+        "width_m": 1.5,
+        "depth_m": 0.8,
+        "side_slope_h_v": 0,
+        "manning_n": 0.018,
+        "energy_slope_m_m": 0.003,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "SYN-02",
+        "station_m": 500,
+        "data_class": "synthetic",
+        "catchment_km2": 0.75,
+        "description": "High demand relative to reference"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 10.842000000000002,
+        "flow_area_m2": 1.2000000000000002,
+        "wetted_perimeter_m": 3.1,
+        "top_width_m": 1.5,
+        "hydraulic_radius_m": 0.38709677419354843,
+        "reference_flow_m3_s": 1.939467038529824,
+        "reference_velocity_m_s": 1.6162225321081864,
+        "froude_reference": 0.5769280568976102,
+        "demand_reference_ratio": 5.590195545792092,
+        "effective_width_m": 1.5,
+        "normal_depth_m": null,
+        "critical_depth_m": 1.7463143662822649
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    },
+    {
+      "analysis": {
+        "runoff_coefficient": 0.4,
+        "rainfall_intensity_mm_h": 60,
+        "section_type": "trapezoidal",
+        "width_m": 1.2,
+        "depth_m": 0.6,
+        "side_slope_h_v": 1.5,
+        "manning_n": 0.025,
+        "energy_slope_m_m": 0.004,
+        "max_depth_m": 2,
+        "obstruction_width_m": 0,
+        "low_intensity": 20,
+        "high_intensity": 80,
+        "notes": "",
+        "case_id": "SYN-03",
+        "station_m": 750,
+        "data_class": "synthetic",
+        "catchment_km2": 0.2,
+        "description": "Side-drain reference scenario"
+      },
+      "sediment": {
+        "material_type": "unknown",
+        "d50_mm": null,
+        "grain_density_kg_m3": 2650,
+        "water_density_kg_m3": 1000,
+        "radius_m": 0.5,
+        "energy_slope_m_m": 0.002,
+        "theta_critical": null,
+        "threshold_basis": ""
+      },
+      "observation": "",
+      "result": {
+        "runoff_m3_s": 1.3344000000000005,
+        "flow_area_m2": 1.2599999999999998,
+        "wetted_perimeter_m": 3.363330765278393,
+        "top_width_m": 3,
+        "hydraulic_radius_m": 0.3746286309415975,
+        "reference_flow_m3_s": 1.6565117047526634,
+        "reference_velocity_m_s": 1.3146918291687808,
+        "froude_reference": 0.647686455167435,
+        "demand_reference_ratio": 0.8055481866934602,
+        "effective_width_m": 1.2,
+        "normal_depth_m": 0.5366586335574952,
+        "critical_depth_m": null
+      },
+      "sediment_result": {
+        "status": "not_applicable",
+        "shields": null,
+        "average_shear_pa": null,
+        "critical_shear_pa": null,
+        "threshold_ratio": null
+      }
+    }
+  ],
+  "equations": {
+    "runoff": "Q=0.278 C i A (mm/h, km², m³/s)",
+    "geometry": "Rectangle A=by P=b+2y T=b; trapezoid A=y(b+zy) P=b+2y√(1+z²) T=b+2zy",
+    "conveyance": "R=A/P; Q=A R^(2/3) √Sf/n; V=Q/A; Fr=V/√(gA/T)",
+    "normal_depth": "90-iteration bracketed bisection on [0,allowable depth]; outside domain returns null",
+    "critical_depth": "Rectangle yc=(Q²/(g b²))^(1/3)",
+    "sediment": "τ=ρw g R Sf; θ=τ/[(ρs−ρw) g d50]; τc=θc(ρs−ρw)g d50; g=9.81 m/s²"
+  },
+  "references": [
+    {
+      "title": "FHWA HEC-22 fourth edition (2024), Chapter 4.2.2 and Chapter 6 open-channel flow; international methodological context",
+      "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf"
+    },
+    {
+      "title": "USACE HEC-RAS 6.1 sediment technical reference, Critical Thresholds, noncohesive equation (1)",
+      "url": "https://www.hec.usace.army.mil/confluence/rasdocs/d2sd/ras2dsedtr/6.1/model-description/critical-thresholds-for-transport-and-erosion"
+    },
+    {
+      "title": "RichDEM Priority-Flood original algorithm reference; own implementation, not a GRASS match",
+      "url": "https://richdem.readthedocs.io/en/latest/cpp_api.html"
+    }
+  ],
+  "advanced_hydraulics": "NOT VALIDATED / UNAVAILABLE — no HDS-5 headwater benchmarks passed"
+}
