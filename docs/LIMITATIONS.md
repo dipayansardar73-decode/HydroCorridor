@@ -1,6 +1,6 @@
 # Release limits and engineering interpretation
 
-- Independent research prototype, no NHAI affiliation or Indian code compliance claim. Published highway package chainages are contextual metadata, not used to georeference the example. GradeOps/PaveCheck are not part of this release.
+- Independent research prototype, no institutional endorsement or Indian code compliance claim. Published highway package chainages are contextual metadata, not used to georeference the example. GradeOps/PaveCheck are not part of this release.
 - Free-surface rectangular/trapezoidal screening is functional. Circular/pressurised flow, inlet/outlet-control headwater, culvert capacity certification, backwater, road overtopping, energy dissipator design, scour depth and erosion rate are unavailable. Advanced HDS-5 gate remains closed; no published headwater examples or HY-8 comparisons were run.
 - DEM is satellite DSM, not measured invert/crest geometry. Priority-flood corrections can remove real depressions; inspect correction layers or provide a preserved sink mask. No hypothetical culvert is burned into terrain. D8 concentrates runoff into one cell path and is sensitive to grid size and flat handling.
 - Original priority-flood/D8 implementation was tested on deterministic invariants and shared Python/TypeScript basin fixtures. GRASS/r.watershed was consulted as a reference but not run; no algorithm-equivalence claim. Forward/reverse tracing and area checks do not establish real watershed correctness.

@@ -758,7 +758,7 @@ export default function App() {
             <p>
               Independent research prototype.
               <br />
-              No NHAI affiliation or design approval.
+              For preliminary screening only.
             </p>
             <label>
               <input

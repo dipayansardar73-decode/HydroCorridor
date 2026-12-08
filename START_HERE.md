@@ -6,4 +6,4 @@ Select **Load public Badami study** to view the acquired terrain, land cover and
 
 For local development, follow the [README](README.md). Raw DEM conditioning and processing of new terrain require the local Python environment; the public site operates on bundled or imported preprocessed case JSON.
 
-This is an independent preliminary engineering screening prototype. It is not an NHAI-approved or construction-ready design application. See [limitations](docs/LIMITATIONS.md) and [verification](docs/VERIFICATION.md).
+This is an independent preliminary engineering screening prototype. It is not an approved or construction-ready design application. See [limitations](docs/LIMITATIONS.md) and [verification](docs/VERIFICATION.md).
