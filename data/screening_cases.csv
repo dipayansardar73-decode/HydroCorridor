@@ -1,0 +1,4 @@
+case_id,station_m,data_class,catchment_km2,runoff_coefficient,rainfall_intensity_mm_h,section_type,width_m,depth_m,side_slope_h_v,manning_n,energy_slope_m_m,description
+SYN-01,250,synthetic,0.10,0.50,40,rectangular,2.0,1.0,0,0.015,0.005,Small catchment scenario
+SYN-02,500,synthetic,0.75,0.65,80,rectangular,1.5,0.8,0,0.018,0.003,High demand relative to reference
+SYN-03,750,synthetic,0.20,0.40,60,trapezoidal,1.2,0.6,1.5,0.025,0.004,Side-drain reference scenario

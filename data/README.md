@@ -1,0 +1,7 @@
+# HydroCorridor starter data and verification fixtures
+These files are deliberately synthetic training and numerical verification datasets, not actual measurements of NH-748A or Bellary Bypass. They use local demonstration stationing, not official project chainage. project_context.json contains separately sourced published scope metadata only. The real-data sources are in data_sources.csv; raw external DEM, rainfall, land-cover and surveyed alignment files are not bundled. Acquire them in Codex if access and licensing permit; otherwise use the import workflow.
+- screening_cases.csv: editable scenarios for a rectangular open-channel/free-surface conveyance reference (NOT culvert capacity). Inputs labelled synthetic.
+- sediment_cases.csv: uniform-flow noncohesive sediment scenario test cases, plus a cohesive/non-applicable test.
+- synthetic_dem.asc: 3x3 synthetic DEM, local metric coordinate system; all 9 cells drain toward lower-right corner if D8 is implemented correctly; cells 30 m square. Treat boundary coverage as incomplete outside this fixture. The raster has no real georeference and should never be plotted on a real basemap.
+- validation_cases.json: hand-calculable numerical fixtures, generated independently from the documented equations using SI units; test values are not field observations. For the Rational Method the chosen rounded conversion factor is 0.278.
+- data_sources.csv: official data sources with resolution/use/limitations. Do not claim download or processing until actually completed.

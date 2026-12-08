@@ -1,0 +1,2 @@
+return_period_years,duration_minutes,time_of_concentration_minutes,intensity_mm_h,source
+10,30,30,40,SYNTHETIC schema test only; not approved IDF or design standard

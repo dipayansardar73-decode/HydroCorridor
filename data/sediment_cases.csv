@@ -1,0 +1,4 @@
+case_id,data_class,material_type,d50_mm,grain_density_kg_m3,water_density_kg_m3,radius_m,energy_slope_m_m,theta_critical,threshold_basis
+SED-01,synthetic,noncohesive,20,2650,1000,0.5,0.002,0.045,assumed testing threshold only
+SED-02,synthetic,noncohesive,20,2650,1000,0.5,0.005,0.045,assumed testing threshold only
+SED-03,synthetic,cohesive,,2650,1000,0.5,0.002,,not applicable

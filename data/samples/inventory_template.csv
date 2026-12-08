@@ -1,0 +1,2 @@
+structure_id,x,y,crs,station_m,station_source,type,width_m,height_m,diameter_m,barrels,length_m,inlet_invert_m,outlet_invert_m,road_crest_m,tailwater_m,vertical_datum,manning_n,energy_slope_m_m,inlet_configuration,condition,survey_date,source,uncertainty,notes
+USER-REPLACE,,,,,,,,,,,,,,,,,,,,,,,,No measurements supplied; replace this template row

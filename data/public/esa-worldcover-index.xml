@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/"><Name>esa-worldcover</Name><Prefix>v200/2021/map/ESA_WorldCover_10m_2021_v200_N15E075</Prefix><KeyCount>1</KeyCount><MaxKeys>30</MaxKeys><IsTruncated>false</IsTruncated><Contents><Key>v200/2021/map/ESA_WorldCover_10m_2021_v200_N15E075_Map.tif</Key><LastModified>2022-10-26T12:44:30.000Z</LastModified><ETag>&quot;ee4a4a2ee4a547cdc4b2c53957ac2048-13&quot;</ETag><Size>103154625</Size><StorageClass>STANDARD</StorageClass></Contents></ListBucketResult>

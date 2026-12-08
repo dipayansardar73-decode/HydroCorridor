@@ -1,0 +1,9 @@
+Valid cells: 47397/47730; cell area 900 m²
+Original elevation retained; priority-flood spill filling, flats route to earlier flood parent
+Changed cells: 3743; maximum correction 3.3999 m; uncertain corrections require review
+D8 distance-corrected downhill; inclusive accumulation; acyclic topological traversal passed
+Terminal accumulated cells 47397 = valid cell count
+Stream threshold 18000 m²; exact segment/route intersections; dedup within 63.64 m
+Nearest stream-cell outlets; original/snap coordinates retained; no hypothetical culvert burning
+Catchment areas count actual metric cells; boundary and NoData tests applied; overlapping basins flagged
+No independent GRASS cross-validation performed; inspect before engineering use

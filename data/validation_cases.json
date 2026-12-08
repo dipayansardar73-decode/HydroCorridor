@@ -1,0 +1,142 @@
+{
+  "data_class": "synthetic analytical and numerical verification fixtures, not field observations",
+  "gravity_m_s2": 9.81,
+  "rational_coefficient": 0.278,
+  "tests": [
+    {
+      "id": "SYN-01",
+      "type": "free_surface_conveyance_screening",
+      "expected": {
+        "runoff_m3_s": 0.556,
+        "flow_area_m2": 2.0,
+        "wetted_perimeter_m": 4.0,
+        "top_width_m": 2.0,
+        "hydraulic_radius_m": 0.5,
+        "reference_flow_m3_s": 5.939324787602263,
+        "reference_velocity_m_s": 2.9696623938011313,
+        "froude_reference": 0.9481402330051631,
+        "demand_reference_ratio": 0.09361333482900171
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "SYN-02",
+      "type": "free_surface_conveyance_screening",
+      "expected": {
+        "runoff_m3_s": 10.842000000000002,
+        "flow_area_m2": 1.2000000000000002,
+        "wetted_perimeter_m": 3.1,
+        "top_width_m": 1.5,
+        "hydraulic_radius_m": 0.38709677419354843,
+        "reference_flow_m3_s": 1.9394670385298236,
+        "reference_velocity_m_s": 1.616222532108186,
+        "froude_reference": 0.57692805689761,
+        "demand_reference_ratio": 5.590195545792094
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "SYN-03",
+      "type": "free_surface_conveyance_screening",
+      "expected": {
+        "runoff_m3_s": 1.3344000000000005,
+        "flow_area_m2": 1.2599999999999998,
+        "wetted_perimeter_m": 3.363330765278393,
+        "top_width_m": 3.0,
+        "hydraulic_radius_m": 0.3746286309415975,
+        "reference_flow_m3_s": 1.6565117047526636,
+        "reference_velocity_m_s": 1.3146918291687808,
+        "froude_reference": 0.647686455167435,
+        "demand_reference_ratio": 0.8055481866934601
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "SED-01",
+      "type": "sediment_mobility",
+      "expected": {
+        "average_shear_pa": 9.81,
+        "critical_shear_pa": 14.56785,
+        "shields": 0.030303030303030304,
+        "threshold_ratio": 0.6734006734006734
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "SED-02",
+      "type": "sediment_mobility",
+      "expected": {
+        "average_shear_pa": 24.525000000000002,
+        "critical_shear_pa": 14.56785,
+        "shields": 0.07575757575757576,
+        "threshold_ratio": 1.6835016835016836
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "SED-03",
+      "type": "sediment_mobility",
+      "expected_status": "not_applicable",
+      "expected_theta": null
+    },
+    {
+      "id": "WEIGHTED-C",
+      "type": "weighted_coefficient",
+      "areas_km2": [
+        0.06,
+        0.04
+      ],
+      "coefficients": [
+        0.8,
+        0.3
+      ],
+      "rainfall_intensity_mm_h": 50,
+      "expected": {
+        "weighted_coefficient": 0.6,
+        "runoff_m3_s": 0.834
+      },
+      "relative_tolerance": 1e-06
+    },
+    {
+      "id": "D8-3X3",
+      "type": "terrain",
+      "input_file": "synthetic_dem.asc",
+      "destination_cell_zero_based": [
+        2,
+        2
+      ],
+      "expected": {
+        "inclusive_contributing_cells": 9,
+        "contributing_area_m2": 8100,
+        "contributing_area_km2": 0.0081,
+        "touches_raster_boundary": true
+      }
+    },
+    {
+      "id": "INVALID-C",
+      "type": "validation",
+      "input": {
+        "C": 1.2,
+        "A_km2": 0.1,
+        "intensity_mm_h": 40
+      },
+      "expected_status": "reject"
+    },
+    {
+      "id": "INVALID-ROUGHNESS",
+      "type": "validation",
+      "input": {
+        "n": 0.0
+      },
+      "expected_status": "reject"
+    },
+    {
+      "id": "INVALID-D50",
+      "type": "validation",
+      "input": {
+        "d50_mm": 0.0
+      },
+      "expected_status": "reject"
+    }
+  ]
+}

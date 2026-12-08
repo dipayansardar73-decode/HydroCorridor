@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HydroCorridor portable case v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "data_class",
+    "crs",
+    "grid",
+    "alignment",
+    "candidates",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "data_class": { "enum": ["synthetic", "public", "user_supplied"] },
+    "crs": { "type": "string" },
+    "sources": { "type": "array" },
+    "alignment": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": { "type": "number" }
+      }
+    },
+    "grid": {
+      "type": "object",
+      "required": [
+        "rows",
+        "cols",
+        "dx",
+        "dy",
+        "x0",
+        "y0",
+        "elevation",
+        "slope",
+        "hillshade",
+        "accumulation",
+        "receiver"
+      ]
+    },
+    "candidates": { "type": "array" },
+    "parameters": { "type": "object" }
+  },
+  "additionalProperties": true
+}

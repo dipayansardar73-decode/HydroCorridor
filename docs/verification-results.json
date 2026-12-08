@@ -1,0 +1,355 @@
+{
+  "release": "HC-1.0.0",
+  "generated_at": "2026-12-08T16:16:13.907140+00:00",
+  "supplied_fixture_checks": [
+    {
+      "case": "SYN-01",
+      "quantity": "runoff_m3_s",
+      "expected": 0.556,
+      "computed": 0.556,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "flow_area_m2",
+      "expected": 2.0,
+      "computed": 2.0,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "wetted_perimeter_m",
+      "expected": 4.0,
+      "computed": 4.0,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "top_width_m",
+      "expected": 2.0,
+      "computed": 2.0,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "hydraulic_radius_m",
+      "expected": 0.5,
+      "computed": 0.5,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "reference_flow_m3_s",
+      "expected": 5.939324787602263,
+      "computed": 5.939324787602262,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "reference_velocity_m_s",
+      "expected": 2.9696623938011313,
+      "computed": 2.969662393801131,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "froude_reference",
+      "expected": 0.9481402330051631,
+      "computed": 0.948140233005163,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-01",
+      "quantity": "demand_reference_ratio",
+      "expected": 0.09361333482900171,
+      "computed": 0.09361333482900172,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "runoff_m3_s",
+      "expected": 10.842000000000002,
+      "computed": 10.842000000000002,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "flow_area_m2",
+      "expected": 1.2000000000000002,
+      "computed": 1.2000000000000002,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "wetted_perimeter_m",
+      "expected": 3.1,
+      "computed": 3.1,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "top_width_m",
+      "expected": 1.5,
+      "computed": 1.5,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "hydraulic_radius_m",
+      "expected": 0.38709677419354843,
+      "computed": 0.38709677419354843,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "reference_flow_m3_s",
+      "expected": 1.9394670385298236,
+      "computed": 1.939467038529824,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "reference_velocity_m_s",
+      "expected": 1.616222532108186,
+      "computed": 1.6162225321081864,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "froude_reference",
+      "expected": 0.57692805689761,
+      "computed": 0.5769280568976102,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "quantity": "demand_reference_ratio",
+      "expected": 5.590195545792094,
+      "computed": 5.590195545792092,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "runoff_m3_s",
+      "expected": 1.3344000000000005,
+      "computed": 1.3344000000000005,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "flow_area_m2",
+      "expected": 1.2599999999999998,
+      "computed": 1.2599999999999998,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "wetted_perimeter_m",
+      "expected": 3.363330765278393,
+      "computed": 3.363330765278393,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "top_width_m",
+      "expected": 3.0,
+      "computed": 3.0,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "hydraulic_radius_m",
+      "expected": 0.3746286309415975,
+      "computed": 0.3746286309415975,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "reference_flow_m3_s",
+      "expected": 1.6565117047526636,
+      "computed": 1.6565117047526634,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "reference_velocity_m_s",
+      "expected": 1.3146918291687808,
+      "computed": 1.3146918291687808,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "froude_reference",
+      "expected": 0.647686455167435,
+      "computed": 0.647686455167435,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "quantity": "demand_reference_ratio",
+      "expected": 0.8055481866934601,
+      "computed": 0.8055481866934602,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-01",
+      "quantity": "average_shear_pa",
+      "expected": 9.81,
+      "computed": 9.81,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-01",
+      "quantity": "critical_shear_pa",
+      "expected": 14.56785,
+      "computed": 14.56785,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-01",
+      "quantity": "shields",
+      "expected": 0.030303030303030304,
+      "computed": 0.030303030303030304,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-01",
+      "quantity": "threshold_ratio",
+      "expected": 0.6734006734006734,
+      "computed": 0.6734006734006734,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-02",
+      "quantity": "average_shear_pa",
+      "expected": 24.525000000000002,
+      "computed": 24.525000000000002,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-02",
+      "quantity": "critical_shear_pa",
+      "expected": 14.56785,
+      "computed": 14.56785,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-02",
+      "quantity": "shields",
+      "expected": 0.07575757575757576,
+      "computed": 0.07575757575757576,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-02",
+      "quantity": "threshold_ratio",
+      "expected": 1.6835016835016836,
+      "computed": 1.6835016835016836,
+      "relative_tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "case": "SED-03",
+      "quantity": "status",
+      "expected": "not_applicable",
+      "computed": "not_applicable",
+      "passed": true
+    }
+  ],
+  "independent_decimal_checks": [
+    {
+      "case": "SYN-01",
+      "independent_decimal_Q": "5.93932478760226203160150803727008338658141742",
+      "independent_decimal_runoff": "0.556000",
+      "engine_Q": 5.939324787602262,
+      "passed": true
+    },
+    {
+      "case": "SYN-02",
+      "independent_decimal_Q": "1.93946703852982351674714872853553851048550174",
+      "independent_decimal_runoff": "10.84200000",
+      "engine_Q": 1.939467038529824,
+      "passed": true
+    },
+    {
+      "case": "SYN-03",
+      "independent_decimal_Q": "1.65651170475266390618807816951676036081034440",
+      "independent_decimal_runoff": "1.334400",
+      "engine_Q": 1.6565117047526634,
+      "passed": true
+    }
+  ],
+  "public_case_checks": [
+    {
+      "candidate": "C-032478",
+      "reverse_cells": 88,
+      "independent_forward_cells": 88,
+      "polygon_area_m2": 79200.0,
+      "cell_count_area_m2": 79200.0,
+      "passed": true,
+      "flags": [
+        "incomplete_upstream_boundary",
+        "landcover_partial_coverage"
+      ]
+    },
+    {
+      "candidate": "C-029935",
+      "reverse_cells": 43,
+      "independent_forward_cells": 43,
+      "polygon_area_m2": 38700.0,
+      "cell_count_area_m2": 38700.0,
+      "passed": true,
+      "flags": []
+    },
+    {
+      "candidate": "C-029084",
+      "reverse_cells": 982,
+      "independent_forward_cells": 982,
+      "polygon_area_m2": 883800.0,
+      "cell_count_area_m2": 883800.0,
+      "passed": true,
+      "flags": [
+        "incomplete_upstream_boundary",
+        "landcover_partial_coverage"
+      ]
+    }
+  ],
+  "fixture_sha256": "be49e383597fcd956a78a3453fa3a889a86cde177a1b91bd1c1af8b273e2fd58",
+  "advanced_HDS5": "NOT VALIDATED / UNAVAILABLE; no headwater procedure released",
+  "external_GIS_validation": "GRASS/HY-8 not run; topology consistency is not independent hydrologic ground truth",
+  "real_case_visual_review": "Actual public terrain and computed rendering inspected in running app; no surveyed catchment validation"
+}

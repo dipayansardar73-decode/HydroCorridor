@@ -1,0 +1,3 @@
+timestamp_utc,value,unit,interval_minutes,scale,source
+2020-01-01T00:00:00Z,100,mm,30,0.1,Synthetic unit-conversion training case; not NASA data
+2020-01-01T00:30:00Z,40,mm/h,30,1,Synthetic rate training case; not observed rainfall

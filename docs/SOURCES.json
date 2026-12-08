@@ -1,0 +1,122 @@
+{
+  "release": "HC-1.0.0",
+  "sources": [
+    {
+      "id": "HEC22-2024",
+      "title": "Urban Drainage Design, HEC-22 fourth edition",
+      "edition": "FHWA-HIF-24-006, February 2024",
+      "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/hif24006.pdf",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "\u00a74.2.2 equation 4.1 Rational Method, hectares divisor 360; converted to km\u00b2 with rounded fixture factor 0.278",
+        "\u00a74.2.2.1 equation 4.2 weighted coefficient",
+        "\u00a76.1.2 equation 6.4 rectangular Froude",
+        "\u00a76.1.4 equation 6.5 Manning SI multiplier 1",
+        "\u00a76.2.2 equations 6.7\u20136.9 section geometry"
+      ],
+      "use": "International methodological reference, not Indian contract compliance; no acceptance limits copied"
+    },
+    {
+      "id": "USACE-SED-6.1",
+      "title": "HEC-RAS 6.1 2D sediment technical reference \u2014 Critical Thresholds for Transport and Erosion",
+      "url": "https://www.hec.usace.army.mil/confluence/rasdocs/d2sd/ras2dsedtr/6.1/model-description/critical-thresholds-for-transport-and-erosion",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "Noncohesive Sediments equation (1), critical shear / submerged grain weight = critical Shields"
+      ],
+      "use": "Critical stress relation; explicit user/scenario theta_c, no universal threshold adopted"
+    },
+    {
+      "id": "RICHDEM",
+      "title": "RichDEM C++ Reference and depression filling",
+      "url": "https://richdem.readthedocs.io/en/latest/cpp_api.html",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "PriorityFlood_Original description, boundary priority queue and spill elevation filling"
+      ],
+      "use": "Conceptual algorithm reference; original Python implementation, separate flat parent routing, no software-equivalence claim"
+    },
+    {
+      "id": "GRASS-WATERSHED",
+      "title": "GRASS 8.5 r.watershed",
+      "url": "https://grass.osgeo.org/grass-stable/manuals/r.watershed.html",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "Parameters accumulation, depression, drainage; notes A\u1d40 least-cost algorithm and masking"
+      ],
+      "use": "Reference only. GRASS was not executed; custom implementation is not the GRASS algorithm"
+    },
+    {
+      "id": "GRASS-OUTLET",
+      "title": "GRASS 8.5 r.water.outlet",
+      "url": "https://grass.osgeo.org/grass-stable/manuals/r.water.outlet.html",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "Description and input drainage/output basin/outlet coordinates"
+      ],
+      "use": "Reference for outlet basin workflow; not executed"
+    },
+    {
+      "id": "COP-DEM",
+      "title": "Copernicus DEM AWS source and official product description",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "documentation": "https://copernicus-dem-30m.s3.amazonaws.com/readme.html",
+      "license_and_datum": "https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "AWS 2021 release, public bucket, COG structure; official EGM2008, WGS84, user attribution obligations"
+      ],
+      "use": "Actual cropped raster; asset paths discovered by bucket prefix listing, not a guessed download"
+    },
+    {
+      "id": "WORLDCOVER",
+      "title": "ESA WorldCover data access",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "doi": "https://doi.org/10.5281/zenodo.7254221",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "Products 2021 v200, AWS S3 map delivery, 3\u00d73 degree tiles, CC BY 4.0 attribution"
+      ],
+      "use": "Actual cropped raster, categorical nearest-neighbour reprojection"
+    },
+    {
+      "id": "IMERG",
+      "title": "NASA GPM IMERG data access",
+      "url": "https://gpm.nasa.gov/data/imerg",
+      "accessed": "2026-12-08",
+      "consulted": [
+        "Popular IMERG downloads, units, accumulation scaling/interval warnings, Final Run research context"
+      ],
+      "use": "Access guidance only; no rainfall downloaded; CSV conversion requires explicit product metadata"
+    },
+    {
+      "id": "OSM",
+      "title": "OpenStreetMap road source",
+      "url": "https://www.openstreetmap.org/way/1276231305",
+      "license": "https://www.openstreetmap.org/copyright",
+      "use": "Actual public Ramadurga Road SH14 study geometry; not NH-748A project alignment"
+    },
+    {
+      "id": "HDS5",
+      "title": "FHWA HDS-5 third edition, 2012",
+      "url": "https://www.fhwa.dot.gov/engineering/hydraulics/pubs/12026/hif12026.pdf",
+      "use": "Future advanced feature only. No coefficients implemented, no headwater examples benchmarked; NOT VALIDATED / UNAVAILABLE"
+    },
+    {
+      "id": "INDIA-CONTEXT",
+      "title": "Indian highway design context",
+      "urls": [
+        "https://irc.nic.in/",
+        "https://morth.nic.in/sites/default/files/Manual_for_Specifications_and_Standards_for_Four_Laning_of_National_Highways_through_Public_Private.pdf",
+        "https://nhai.gov.in/nhai/sites/default/files/project_agreement/N0401205003KA.pdf"
+      ],
+      "use": "Context from supplied brief. Contract applicability and authorised technical clauses were not independently verified. No IRC/IS/MoRTH compliance or numeric limits asserted"
+    },
+    {
+      "id": "SUPPLIED-FIXTURES",
+      "title": "User-provided implementation pack",
+      "uri": "data/validation_cases.json; data/*.csv; synthetic_dem.asc",
+      "use": "Synthetic verification datasets, not highway measurements; expected results independently recomputed at high precision"
+    }
+  ]
+}

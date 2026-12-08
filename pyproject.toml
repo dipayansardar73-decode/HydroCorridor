@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "hydrocorridor"
+version = "1.0.0"
+description = "Traceable highway drainage screening research workstation"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.3.5", "scipy==1.16.3", "rasterio==1.4.3", "shapely==2.1.2", "pyproj==3.7.2", "requests==2.32.5"]
+[project.optional-dependencies]
+test = ["pytest==9.0.1"]
+[project.scripts]
+hydrocorridor = "hydrocorridor.cli:main"
+[tool.setuptools.packages.find]
+where = ["engine"]
+[tool.pytest.ini_options]
+pythonpath = ["engine"]
+testpaths = ["tests"]
