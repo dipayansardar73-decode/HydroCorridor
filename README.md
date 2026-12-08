@@ -10,7 +10,7 @@ HydroCorridor is an independent, open-source research prototype that connects te
 
 **Affiliation:** Department of Civil Engineering, Jadavpur University, India
 
-> **Scope:** preliminary engineering screening. HydroCorridor is not an institutionally certified or construction-ready design application. It does not establish culvert design capacity, predict flood inundation or replace field survey and professionally responsible hydraulic assessment. The affiliation identifies the author; it does not imply institutional endorsement.
+> **Scope:** preliminary engineering screening. HydroCorridor is not an NHAI-approved, institutionally certified or construction-ready design application. It does not establish culvert design capacity, predict flood inundation or replace field survey and professionally responsible hydraulic assessment. The affiliation identifies the author; it does not imply institutional endorsement.
 
 ## The engineering problem
 
@@ -297,7 +297,7 @@ Browser tests use locally installed Chrome. Set `HC_TEST_BASE_URL` to test anoth
 
 ## Engineering assumptions and limitations
 
-- **Not a design approval:** no institutional endorsement, Indian contract/code compliance claim or construction recommendation.
+- **Not a design approval:** no NHAI affiliation, Indian contract/code compliance claim or construction recommendation.
 - **No advanced culvert headwater release:** HDS-5 inlet/outlet control, backwater, pressurised flow, overtopping and HY-8 agreement are unavailable until independently benchmarked.
 - **Terrain limitations:** satellite DSM, uncertain depression corrections, resolution-sensitive D8 routing and incomplete boundary basins require review. No surveyed invert, crest, tailwater or culvert inventory is inferred.
 - **Hydrology limitations:** no validated time-of-concentration implementation or approved local IDF is supplied. Scenario intensity has no assigned design return period.

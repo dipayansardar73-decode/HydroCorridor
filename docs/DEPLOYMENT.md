@@ -29,7 +29,7 @@ The site was opened as a signed-out visitor in the in-app browser. No login, API
 | Public report endpoint | Standalone example HTML returned successfully |
 | Browser console | No captured error or warning entries during these interactions |
 
-`public-export-report.json` and `.html` in [deployment evidence](deployment/) are actual exports from the public application. The SYN-01 values in the downloaded JSON agree with 0.556 m³/s runoff and 5.9393247876 m³/s uniform-flow reference to floating-point precision.
+`public-export-report.json` and `.html` in [deployment evidence](deployment/) are actual exports from the public application. The SYN-01 values in the downloaded JSON agree with 0.556 m³/s runoff and 5.9393247876 m³/s uniform-flow reference to floating-point precision. `public-gis.jpg` is a screenshot of the public application, not the local preview.
 
 The original engineering release has 52 passing Python tests, 32 passing TypeScript/unit tests and 14 browser integration tests. The publication checkout reran the Python/TypeScript tests and production build; GitHub-hosted CI also passed. Public browser verification is a focused deployment check, not a new field-accuracy claim or an assertion that every possible input was tested remotely.
 

@@ -18,4 +18,4 @@ Truthful CV entry:
 
 “Developed HydroCorridor, an open-source research prototype connecting Python terrain/catchment processing with an interactive React engineering workstation. Implemented and tested Rational Method runoff, Manning free-surface references, normal-depth solving and noncohesive Shields scenarios; integrated attributed public DEM/land-cover/road data, uncertainty flags and reproducible reports.”
 
-Individual contribution: explain the code and methods you personally understand and reviewed. If discussing AI-assisted development, say that implementation was developed with Codex and distinguish software testing from your own engineering review. Do not claim professional certification, official adoption, field inspection or advanced culvert design.
+Individual contribution: explain the code and methods you personally understand and reviewed. If discussing AI-assisted development, say that implementation was developed with Codex and distinguish software testing from your own engineering review. Do not claim professional certification, NHAI adoption, field inspection or advanced culvert design.

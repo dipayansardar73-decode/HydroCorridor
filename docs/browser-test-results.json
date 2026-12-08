@@ -1,7 +1,7 @@
 {
   "config": {
-    "configFile": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/playwright.config.ts",
-    "rootDir": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser",
+    "configFile": "${PROJECT_ROOT}/playwright.config.ts",
+    "rootDir": "${PROJECT_ROOT}/tests/browser",
     "forbidOnly": false,
     "fullyParallel": false,
     "globalSetup": null,
@@ -33,7 +33,7 @@
     "quiet": false,
     "projects": [
       {
-        "outputDir": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/test-results",
+        "outputDir": "${PROJECT_ROOT}/test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -41,7 +41,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser",
+        "testDir": "${PROJECT_ROOT}/tests/browser",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -66,7 +66,7 @@
       "specs": [
         {
           "title": "golden equations in interface, rainfall and geometry recalculate",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -79,58 +79,28 @@
                 {
                   "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 10638,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:28:3",
-                    "location": {
-                      "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                      "column": 5,
-                      "line": 9
-                    },
-                    "snippet": "   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                        "column": 5,
-                        "line": 9
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n\n   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:28:3"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 1824,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-08T20:59:40.417Z",
+                  "startTime": "2026-12-08T16:13:45.991Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/test-results/workstation-golden-equatio-aa866-ll-and-geometry-recalculate/trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                    "column": 5,
-                    "line": 9
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-2d89ae7c7c6d09d168b8",
           "file": "workstation.spec.ts",
-          "line": 23,
+          "line": 8,
           "column": 1
         },
         {
           "title": "invalid engineering inputs show errors and recover",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -141,60 +111,30 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 1,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 10698,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:45:3",
-                    "location": {
-                      "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                      "column": 5,
-                      "line": 9
-                    },
-                    "snippet": "   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                        "column": 5,
-                        "line": 9
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n\n   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:45:3"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 1468,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-08T20:59:53.252Z",
+                  "startTime": "2026-12-08T16:13:48.666Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/test-results/workstation-invalid-engine-05613-uts-show-errors-and-recover/trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                    "column": 5,
-                    "line": 9
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-90a6c10037b571e1040f",
           "file": "workstation.spec.ts",
-          "line": 44,
+          "line": 9,
           "column": 1
         },
         {
           "title": "sediment golden and cohesive applicability",
-          "ok": false,
+          "ok": true,
           "tags": [],
           "tests": [
             {
@@ -205,55 +145,25 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 2,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "failed",
-                  "duration": 10395,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:62:3",
-                    "location": {
-                      "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                      "column": 5,
-                      "line": 9
-                    },
-                    "snippet": "   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                        "column": 5,
-                        "line": 9
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n\n   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:62:3"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 1453,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-08T21:00:05.640Z",
+                  "startTime": "2026-12-08T16:13:50.146Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/test-results/workstation-sediment-golden-and-cohesive-applicability/trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                    "column": 5,
-                    "line": 9
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "unexpected"
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-2311beac97e6d25f0f97",
           "file": "workstation.spec.ts",
-          "line": 61,
+          "line": 10,
           "column": 1
         },
         {
@@ -269,55 +179,25 @@
               "projectName": "",
               "results": [
                 {
-                  "workerIndex": 3,
+                  "workerIndex": 0,
                   "parallelIndex": 0,
-                  "status": "interrupted",
-                  "duration": 7824,
-                  "error": {
-                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n",
-                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:81:3",
-                    "location": {
-                      "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                      "column": 5,
-                      "line": 9
-                    },
-                    "snippet": "   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();"
-                  },
-                  "errors": [
-                    {
-                      "location": {
-                        "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                        "column": 5,
-                        "line": 9
-                      },
-                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Project setup', exact: true })\nExpected: visible\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Project setup', exact: true })\u001b[22m\n\n\n   7 |   await expect(\n   8 |     page.getByRole(\"heading\", { name: \"Project setup\", exact: true }),\n>  9 |   ).toBeVisible();\n     |     ^\n  10 |   await expect(\n  11 |     page.getByText(\"Saved on this device\", { exact: false }),\n  12 |   ).toBeVisible();\n    at open (/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:9:5)\n    at /Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts:81:3"
-                    }
-                  ],
+                  "status": "passed",
+                  "duration": 2030,
+                  "errors": [],
                   "stdout": [],
                   "stderr": [],
                   "retry": 0,
-                  "startTime": "2026-12-08T21:00:17.105Z",
+                  "startTime": "2026-12-08T16:13:51.608Z",
                   "annotations": [],
-                  "attachments": [
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/test-results/workstation-public-data-lo-14793-cover-weighted-coefficients/trace.zip"
-                    }
-                  ],
-                  "errorLocation": {
-                    "file": "/Users/dipayansardar/Documents/Codex/2026-12-08/wa/outputs/HydroCorridor-public/tests/browser/workstation.spec.ts",
-                    "column": 5,
-                    "line": 9
-                  }
+                  "attachments": []
                 }
               ],
-              "status": "skipped"
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-8af786cce8c72f70aa82",
           "file": "workstation.spec.ts",
-          "line": 78,
+          "line": 11,
           "column": 1
         },
         {
@@ -331,13 +211,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2513,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:13:53.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-89891263e3978aaf65c3",
           "file": "workstation.spec.ts",
-          "line": 113,
+          "line": 12,
           "column": 1
         },
         {
@@ -351,13 +245,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1396,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:13:56.167Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-dabf96f3e4f753f99d48",
           "file": "workstation.spec.ts",
-          "line": 149,
+          "line": 13,
           "column": 1
         },
         {
@@ -371,13 +279,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1356,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:13:57.573Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-5816ff12343ca8fb9224",
           "file": "workstation.spec.ts",
-          "line": 168,
+          "line": 14,
           "column": 1
         },
         {
@@ -391,13 +313,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1443,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:13:58.938Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-2e62c9ae13ca4826cbf2",
           "file": "workstation.spec.ts",
-          "line": 188,
+          "line": 15,
           "column": 1
         },
         {
@@ -411,13 +347,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1370,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:00.392Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-8a5c291924abeed59b82",
           "file": "workstation.spec.ts",
-          "line": 211,
+          "line": 16,
           "column": 1
         },
         {
@@ -431,13 +381,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1726,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:01.771Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-032b99055484e0677160",
           "file": "workstation.spec.ts",
-          "line": 224,
+          "line": 17,
           "column": 1
         },
         {
@@ -451,13 +415,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1842,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:03.506Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-0d389e312cda115a338b",
           "file": "workstation.spec.ts",
-          "line": 248,
+          "line": 18,
           "column": 1
         },
         {
@@ -471,13 +449,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2369,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:05.357Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-74f6fa83ac71143a9bfa",
           "file": "workstation.spec.ts",
-          "line": 281,
+          "line": 19,
           "column": 1
         },
         {
@@ -491,13 +483,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2330,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:07.733Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-4b055bee8d46f544936b",
           "file": "workstation.spec.ts",
-          "line": 303,
+          "line": 20,
           "column": 1
         },
         {
@@ -511,13 +517,27 @@
               "expectedStatus": "passed",
               "projectId": "",
               "projectName": "",
-              "results": [],
-              "status": "skipped"
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1453,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T16:14:10.071Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
             }
           ],
           "id": "d8e66ccc991aa8b4b7d0-0fe0de3b72959a30115a",
           "file": "workstation.spec.ts",
-          "line": 339,
+          "line": 21,
           "column": 1
         }
       ]
@@ -525,11 +545,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-08T20:59:39.974Z",
-    "duration": 45538.909999999996,
-    "expected": 0,
-    "skipped": 11,
-    "unexpected": 3,
+    "startTime": "2026-12-08T16:13:45.599Z",
+    "duration": 46992.909,
+    "expected": 14,
+    "skipped": 0,
+    "unexpected": 0,
     "flaky": 0
   }
 }

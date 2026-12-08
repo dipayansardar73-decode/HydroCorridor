@@ -3,4 +3,5 @@ Copernicus DEM GLO-30,https://registry.opendata.aws/copernicus-dem/,approx 30 m 
 NASA GPM IMERG,https://gpm.nasa.gov/data/directory,0.1 degree / 30 min products,historical precipitation scenarios,satellite estimate not approved IDF; confirm units and version
 ESA WorldCover 2021 v200,https://esa-worldcover.org/en/data-access,approx 10 m,land cover and weighted runoff scenarios,classes do not uniquely determine runoff coefficients
 IMD Hydrometeorological Services,https://mausam.imd.gov.in/responsive/servicesHydrological.php,variable,legitimately available local rainfall and IDF inputs,approved station-specific intensity and return period must be supplied
+NHAI Package 3 agreement,https://nhai.gov.in/nhai/sites/default/files/project_agreement/N0401205003KA.pdf,project scope,project context,not a georeferenced as-built inventory
 Badami Highways,https://badamihighways.com/,published project scope,project context,scope counts not measurements or coordinates

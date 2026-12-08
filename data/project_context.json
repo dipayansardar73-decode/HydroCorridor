@@ -1,0 +1,23 @@
+{
+  "provenance": "published project context only; not an as-built asset inventory",
+  "name": "Belgaum–Hungund–Raichur section of NH-748A, Package 3",
+  "official_design_chainage_km": [
+    89.9,
+    136.1
+  ],
+  "length_km": 46.2,
+  "lanes": 4,
+  "paved_shoulders": true,
+  "published_scope": {
+    "box_culverts": 143,
+    "crossroad_culverts": 15,
+    "major_bridges": 3,
+    "minor_bridges": 19
+  },
+  "sources": [
+    "https://nhai.gov.in/nhai/sites/default/files/project_agreement/N0401205003KA.pdf",
+    "https://badamihighways.com/"
+  ],
+  "verified_alignment": null,
+  "surveyed_inventory": null
+}
